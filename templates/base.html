@@ -1,0 +1,87 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>{% block title %}ByteFlow Digital{% endblock %}</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+        
+        <!-- Favicon -->
+        <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/Subject.ico') }}">
+        
+        <!-- CSS -->
+        <link rel="stylesheet" href="{{ url_for('static', filename='assets/css/fontawesome-all.min.css') }}" />
+        <link rel="stylesheet" href="{{ url_for('static', filename='assets/css/main.css') }}" />
+        <noscript><link rel="stylesheet" href="{{ url_for('static', filename='assets/css/noscript.css') }}" /></noscript>
+        
+        {% block styles %}{% endblock %}
+    </head>
+    <body class="{% block body_class %}is-preload{% endblock %}">
+        <div id="page-wrapper">
+
+            <!-- Header -->
+            <header id="header">
+                <h1><a href="{{ url_for('home') }}" id="logo" class="navbar-brand align-items-center" data-url="{{ url_for('home') }}"><img src="{{ url_for('static', filename='images/logo.webp') }}" style="height: 30px; margin: 10px;"></a></h1>
+                <nav id="nav">
+                    <ul>
+                        <li><a href="{{ url_for('home') }}" class="dynamic-link" data-url="{{ url_for('home') }}">Home</a></li>
+                        <li><a href="{{ url_for('services') }}" class="dynamic-link" data-url="{{ url_for('services') }}">Services</a></li>
+                        <li><a href="{{ url_for('portfolio') }}" class="dynamic-link" data-url="{{ url_for('portfolio') }}">Portfolio</a></li>
+                        <li><a href="{{ url_for('about') }}" class="dynamic-link" data-url="{{ url_for('about') }}">About</a></li>
+                        <li><a href="{{ url_for('contact') }}" class="dynamic-link" data-url="{{ url_for('contact') }}">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <!-- Main Content -->
+            <!-- <div id="main" class="wrapper style1"> -->
+                <div class="container">
+                    {% block content %}{% endblock %}
+                </div>
+            <!-- </div> -->
+
+            <!-- Footer -->
+            <footer id="footer">
+                <ul class="icons">
+                    <li><a href="https://twitter.com/ByteFlowDigital" target="_blank" rel="noopener noreferrer" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
+                    <li><a href="https://facebook.com/ByteFlowDigital" target="_blank" rel="noopener noreferrer" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
+                    <li><a href="https://linkedin.com/company/ByteFlowDigital" target="_blank" rel="noopener noreferrer" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+                    <li><a href="https://instagram.com/ByteFlowDigital" target="_blank" rel="noopener noreferrer" class="icon brands alt fa-instagram"><span class="label">Instagram</span></a></li>
+                    <li><a href="https://github.com/ByteFlowDigital" target="_blank" rel="noopener noreferrer" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+                    <li><a href="mailto:byteflowdigital@gmail.com" class="icon solid alt fa-envelope"><span class="label">Email</span></a></li>
+                </ul>
+                <ul class="copyright">
+                    <p style="font-size: 0.75rem;">&copy; <span id="year"></span> ByteFlow Digital. All rights reserved.</p>
+                    <p style="font-size: 0.65rem; opacity: 0.7;">
+                        Design adapted from <a href="https://html5up.net" target="_blank">HTML5 UP</a>,
+                        licensed under <a href="http://creativecommons.org/licenses/by/3.0/" target="_blank">CC BY 3.0</a>
+                    </p>
+                </ul>
+            </footer>
+        </div>
+
+        <!-- Scripts -->
+        <!-- jQuery and Core Libraries -->
+        <script src="{{ url_for('static', filename='assets/js/jquery.min.js') }}"></script>
+        <script src="{{ url_for('static', filename='assets/js/jquery.scrolly.min.js') }}"></script>
+        <script src="{{ url_for('static', filename='assets/js/jquery.dropotron.min.js') }}"></script>
+        <script src="{{ url_for('static', filename='assets/js/jquery.scrollex.min.js') }}"></script>
+        <script src="{{ url_for('static', filename='assets/js/browser.min.js') }}"></script>
+        <script src="{{ url_for('static', filename='assets/js/breakpoints.min.js') }}"></script>
+        <script src="{{ url_for('static', filename='assets/js/util.js') }}"></script>
+        
+        <!-- Main Scripts -->
+        <script src="{{ url_for('static', filename='assets/js/main.js') }}"></script>
+        <script src="{{ url_for('static', filename='assets/js/page-transitions.js') }}"></script>
+
+        <!-- Dynamic Content Scripts -->
+        <script>
+            // Update copyright year
+            document.getElementById("year").textContent = new Date().getFullYear();
+            
+            // Add page transition class to body
+            document.body.classList.add('page-transition-enabled');
+        </script>
+        
+        {% block scripts %}{% endblock %}
+    </body>
+</html>

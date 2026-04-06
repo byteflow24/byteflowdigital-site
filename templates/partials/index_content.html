@@ -1,0 +1,126 @@
+<!-- Banner -->
+<section id="banner">
+    <div class="content">
+        <span class="image">
+            <img src="{{ url_for('static', filename='images/bfdlog.webp') }}" alt="Byte Flow Digital Logo" />
+        </span>
+        <header>
+            <h2>Building Scalable Digital Products</h2>
+            <p>
+                We design and develop high-performance web applications, APIs, and mobile solutions 
+                that help businesses grow, scale, and innovate.
+            </p>
+        </header>
+
+        <div class="actions">
+            <a href="{{ url_for('services') }}" class="button primary dynamic-link" data-url="{{ url_for('services') }}">Our Services</a>
+            <a href="{{ url_for('contact') }}" class="button dynamic-link" data-url="{{ url_for('contact') }}">Get in Touch</a>
+        </div>
+    </div>
+    <a href="#one" class="goto-next scrolly">Next</a>
+</section>
+
+<!-- One -->
+<section id="one" class="spotlight style1 bottom">
+    <span class="image fit main"><img src="{{ url_for('static', filename='images/pic01.webp') }}" alt="Innovative Web & App Development" /></span>
+    <div class="content">
+        <div class="container">
+            <div class="row">
+                <div class="col-4 col-12-medium">
+                    <header>
+                        <h2>Innovative Web & App Development</h2>
+                        <p>Creating cutting-edge digital solutions that drive business growth</p>
+                    </header>
+                </div>
+                <div class="col-4 col-12-medium">
+                    <p>We specialize in developing modern, responsive websites and mobile applications that not only look stunning but also deliver exceptional user experiences. Our development process combines the latest technologies with industry best practices to create solutions that are both powerful and user-friendly.</p>
+                </div>
+                <div class="col-4 col-12-medium">
+                    <p>From e-commerce platforms to custom web applications, we build solutions that are scalable, secure, and optimized for performance. Our team stays ahead of the curve, implementing the latest features and technologies to give your business a competitive edge.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <a href="#two" class="goto-next scrolly">Next</a>
+</section>
+
+<!-- Two -->
+<section id="two" class="spotlight style2 right">
+    <span class="image fit main"><img src="{{ url_for('static', filename='images/pic02.webp') }}" alt="Our Approach" /></span>
+    <div class="content">
+        <header>
+            <h2>Our Approach</h2>
+            <p>Strategic planning and execution for digital success</p>
+        </header>
+        <p>We believe in a collaborative approach to digital development. Our process begins with understanding your business goals and target audience, followed by strategic planning and meticulous execution. We work closely with you throughout the project to ensure the final product exceeds expectations.</p>
+        <ul class="actions">
+            <li><a href="{{ url_for('services') }}" class="button dynamic-link" data-url="{{ url_for('services') }}">Learn More</a></li>
+        </ul>
+    </div>
+    <a href="#three" class="goto-next scrolly">Next</a>
+</section>
+
+<!-- Three -->
+<section id="three" class="spotlight style3 left">
+    <span class="image fit main bottom"><img src="{{ url_for('static', filename='images/pic03.webp') }}" alt="Seamless User Experience" /></span>
+    <div class="content">
+        <header>
+            <h2>Seamless User Experience</h2>
+            <p>Designing intuitive interfaces that users love</p>
+        </header>
+        <p>User experience is at the heart of everything we create. We design interfaces that are not only visually appealing but also intuitive and easy to use. Our focus on user-centered design ensures that your digital products are accessible, engaging, and effective.</p>
+        <ul class="actions">
+            <li><a href="{{ url_for('portfolio') }}" class="button dynamic-link" data-url="{{ url_for('portfolio') }}">View Our Work</a></li>
+        </ul>
+    </div>
+    <a href="#four" class="goto-next scrolly">Next</a>
+</section>
+
+<!-- Four -->
+<section id="four" class="wrapper style1 special fade-up">
+    <div class="container">
+        <header class="major">
+            <h2>Our Services</h2>
+            <p>Comprehensive digital solutions for your business needs</p>
+        </header>
+        <div class="box alt">
+            <div class="row gtr-uniform">
+                <section class="col-4 col-6-medium col-12-xsmall">
+                    <span class="icon solid alt major fa-chart-area"></span>
+                    <h3>Custom Web Solutions</h3>
+                    <p>Custom websites and web applications built with modern technologies.</p>
+                </section>
+                <section class="col-4 col-6-medium col-12-xsmall">
+                    <span class="icon solid alt major fa-plug"></span>
+                    <h3>API Engineering & System Integration</h3>
+                    <p>High-performance APIs and seamless system integrations that power scalable, connected digital ecosystems.</p>
+                </section>
+                <section class="col-4 col-6-medium col-12-xsmall">
+                    <span class="icon solid alt major fa-flask"></span>
+                    <h3>Product Design (UI/UX)</h3>
+                    <p>User-centered design that creates engaging experiences.</p>
+                </section>
+                <section class="col-4 col-6-medium col-12-xsmall">
+                    <span class="icon solid alt major fa-paper-plane"></span>
+                    <h3>Mobile App Development</h3>
+                    <p>Native and cross-platform mobile applications.</p>
+                </section>
+                <section class="col-4 col-6-medium col-12-xsmall">
+                    <span class="icon solid alt major fa-file"></span>
+                    <h3>E-commerce Development</h3>
+                    <p>Custom online stores and shopping experiences.</p>
+                </section>
+                <section class="col-4 col-6-medium col-12-xsmall">
+                    <span class="icon solid alt major fa-lock"></span>
+                    <h3>Cybersecurity</h3>
+                    <p>Comprehensive security solutions for your digital assets.</p>
+                </section>
+            </div>
+        </div>
+        <footer class="major">
+            <ul class="actions special">
+                <li><a href="{{ url_for('contact') }}" class="button dynamic-link" data-url="{{ url_for('contact') }}">Get in Touch</a></li>
+            </ul>
+        </footer>
+    </div>
+</section>

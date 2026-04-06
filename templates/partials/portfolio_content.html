@@ -1,0 +1,125 @@
+<!-- Main -->
+<section id="main" class="wrapper style1">
+<div class="container">
+
+    <header class="major">
+        <h2>Our Portfolio</h2>
+        <p>Showcasing Our Best Work</p>
+    </header>
+
+    <!-- Portfolio Categories -->
+    <section id="portfolio-categories">
+        <div class="row justify-content-center">
+            <div class="col-12">
+                <ul class="actions special">
+                    <li><a href="#web" class="button primary">Web Development</a></li>
+                    <li><a href="#mobile" class="button">Mobile Apps</a></li>
+                    <li><a href="#design" class="button">UI/UX Design</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- Web Development -->
+    <section id="web" class="portfolio-section">
+        <header class="major">
+            <h3>Web Development</h3>
+        </header>
+        <div class="row" style="margin-left: 0; margin-right: 0; justify-content: center;">
+            <div class="col-6 col-12-medium">
+                <section class="box">
+                    <a href="{{ url_for('portfolio_project', project='SecuresSecrets') }}" class="image featured dynamic-link" data-url="{{ url_for('portfolio_project', project='SecuresSecrets') }}">
+                        <img src="{{ url_for('static', filename='images/securessecrets-Web.webp') }}" 
+                            alt="SecuresSecrets Web Platform" />
+                    </a>
+                    <header>
+                        <h3>SecuresSecrets Web Platform</h3>
+                        <p>Full-Stack Secure Solution</p>
+                    </header>
+                    <p>We built the complete SecuresSecrets website from scratch — frontend, backend, database, payments, security, and deployment.</p>
+                    <footer>
+                        <ul class="actions">
+                            <li>
+                                <a href="{{ url_for('portfolio_project', project='SecuresSecrets') }}" class="button alt dynamic-link" data-url="{{ url_for('portfolio_project', project='SecuresSecrets') }}"> View Case Study</a>
+                            </li>
+                        </ul>
+                    </footer>
+                </section>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Applications -->
+    <section id="mobile" class="portfolio-section">
+        <header class="major">
+            <h3>Mobile Applications</h3>
+        </header>
+        <div class="row" style="margin-left: 0; margin-right: 0; justify-content: center;">
+            <div class="col-6 col-12-medium">
+                <section class="box">
+                    <a href="{{ url_for('portfolio_project', project='SecuresSecrets') }}" class="image featured dynamic-link" data-url="{{ url_for('portfolio_project', project='SecuresSecrets') }}">
+                        <img src="{{ url_for('static', filename='images/securessecrets-App.webp') }}" 
+                            alt="SecuresSecrets Mobile App" />
+                    </a>
+                    <header>
+                        <h3>SecuresSecrets Mobile App</h3>
+                        <p>Cross-Platform Secure Experience</p>
+                    </header>
+                    <p>Developed the full mobile app for iOS and Android, including UI, business logic, API integration, and secure sync with the web platform.</p>
+                    <footer>
+                        <ul class="actions">
+                            <li>
+                                <a href="{{ url_for('portfolio_project', project='SecuresSecrets') }}" class="button alt dynamic-link" data-url="{{ url_for('portfolio_project', project='SecuresSecrets') }}"> View Case Study</a>
+                            </li>
+                        </ul>
+                    </footer>
+                </section>
+            </div>
+        </div>
+    </section>
+
+    <!-- UI/UX Design -->
+    <section id="design" class="portfolio-section">
+        <header class="major">
+            <h3>UI/UX Design</h3>
+        </header>
+        <div class="row" style="margin-left: 0; margin-right: 0; justify-content: center;">
+            <div class="col-6 col-12-medium">
+                <section class="box">
+                    <a href="{{ url_for('portfolio_project', project='SecuresSecrets') }}" class="image featured dynamic-link" data-url="{{ url_for('portfolio_project', project='SecuresSecrets') }}">
+                        <img src="{{ url_for('static', filename='images/securessecrets-UI.webp') }}" 
+                            alt="SecuresSecrets UI/UX Design" />
+                    </a>
+                    <header>
+                        <h3>SecuresSecrets UI/UX Design</h3>
+                        <p>Modern &amp; Intuitive Interface</p>
+                    </header>
+                    <p>Designed the complete user experience and interface for both the web platform and mobile app, focusing on security, clarity, and ease of use.</p>
+                    <footer>
+                        <ul class="actions">
+                            <li>
+                                <a href="{{ url_for('portfolio_project', project='SecuresSecrets') }}" class="button alt dynamic-link" data-url="{{ url_for('portfolio_project', project='SecuresSecrets') }}"> View Case Study</a>
+                            </li>
+                        </ul>
+                    </footer>
+                </section>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section id="cta" class="wrapper style2 special fade-up">
+        <div class="container">
+            <header>
+                <h2>Ready to Start Your Project?</h2>
+                <p>Let's create something amazing together</p>
+            </header>
+            <footer>
+                <ul class="actions special">
+                    <li><a href="{{ url_for('contact') }}" class="button dynamic-link" data-url="{{ url_for('contact') }}">Get in Touch</a></li>
+                </ul>
+            </footer>
+        </div>
+    </section>
+
+</div>
+</section>

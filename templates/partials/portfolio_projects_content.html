@@ -1,0 +1,105 @@
+<section id="main" class="wrapper style1">
+<div class="container">
+
+    <!-- Hero -->
+    <header class="major">
+        <h2>{{ project }}</h2>
+        <p>Secure Digital Vault Platform</p>
+    </header>
+
+    <!-- Overview -->
+    <section>
+        <h3>Overview</h3>
+        <p>
+            SecuresSecrets is a full-stack secure platform designed to store and share sensitive data safely.
+            It allows users to control when and how their secrets are shared, ensuring privacy and reliability.
+        </p>
+    </section>
+
+    <!-- Problem -->
+    <section>
+        <h3>Problem Needs to Solve</h3>
+        <p>
+            Users needed a reliable way to store sensitive information and share it securely,
+            especially in cases like account recovery, emergency access, or digital inheritance.
+        </p>
+    </section>
+
+    <!-- Solution -->
+    <section>
+        <h3>Solution</h3>
+        <p>
+            We built a complete ecosystem including a web platform and mobile app,
+            enabling secure storage, scheduled sharing, and inactivity-triggered access.
+        </p>
+    </section>
+
+    <!-- Features -->
+    <section>
+        <h3>Key Features</h3>
+        <ul>
+            <li>End-to-end secure data handling</li>
+            <li>Scheduled secret sharing</li>
+            <li>Inactivity-based sharing triggers</li>
+            <li>Cross-platform sync (Web + Mobile)</li>
+            <li>Authentication & secure API system</li>
+        </ul>
+    </section>
+
+    <!-- Tech Stack -->
+    <section>
+        <h3>Tech Stack</h3>
+        <ul>
+            <li><strong>Frontend:</strong> Flutter, HTML, CSS</li>
+            <li><strong>Backend:</strong> Python (Flask)</li>
+            <li><strong>Database:</strong> PostgreSQL</li>
+            <li><strong>Payments:</strong> PayPal Integration</li>
+            <li><strong>Deployment:</strong> Cloud (Render)</li>
+        </ul>
+    </section>
+
+    <!-- Screenshots -->
+    <section>
+        <h3>Screenshots</h3>
+        <div class="row">
+            <div class="col-4 col-12-medium">
+                <span class="image fit">
+                    <img src="{{ url_for('static', filename='images/securessecrets-Web.webp') }}">
+                </span>
+            </div>
+            <div class="col-4 col-12-medium">
+                <span class="image fit">
+                    <img src="{{ url_for('static', filename='images/securessecrets-App.webp') }}">
+                </span>
+            </div>
+            <div class="col-4 col-12-medium">
+                <span class="image fit">
+                    <img src="{{ url_for('static', filename='images/securessecrets-UI.webp') }}">
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenges -->
+    <section>
+        <h3>Challenges</h3>
+        <p>
+            One of the main challenges was implementing secure timed sharing logic
+            while maintaining system performance and reliability across platforms.
+        </p>
+    </section>
+
+    <!-- CTA -->
+    <section style="text-align:center; margin-top: 3em;">
+        <h3>Interested in a similar project?</h3>
+        <ul class="actions special">
+            <li>
+                <a href="{{ url_for('contact') }}" class="button primary dynamic-link">
+                    Get in Touch
+                </a>
+            </li>
+        </ul>
+    </section>
+
+</div>
+</section>
